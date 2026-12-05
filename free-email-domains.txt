@@ -134,6 +134,7 @@ bse.vic.edu.au
 bsu.edu
 bu.edu
 buffalo.edu
+bufph.anonbox.net
 bulldogs.mgccc.edu
 bulloch.net
 business.smu.edu.sg
@@ -161,6 +162,7 @@ ccpsnet.net
 cen.edu.au
 cercaziende.it
 cgps.org
+chaos.lat
 chariot.net.au
 chat-with-me.com
 chat.free.fr
@@ -957,6 +959,7 @@ ttmail.com
 ttnet.com.tr
 ttu.edu
 tu.ac.th
+tucita.lat
 tulane.edu
 tushmail.com
 tuta.com
