@@ -119,10 +119,10 @@ brainsurfer.de
 brandeis.edu
 breede.co.za
 bresnan.com
-bright.1domenname.store
 brighthouse.com
 brite-mail.com
 broadstripe.net
+bronchusmail.ru
 broncos.uncfsu.edu
 brookdale.edu
 bryant.edu
@@ -140,6 +140,7 @@ c-box.cz
 cablevision.net.mx
 cac.qld.edu.au
 cadinfo.net
+caesareamail.ru
 cairn.edu
 calpoly.edu
 canal21.com
@@ -212,7 +213,6 @@ cytanet.com.cy
 dada.net
 dal.ca
 darden.virginia.edu
-davis.1domenname.store
 davis.k12.ut.us
 deakin.edu
 deakin.edu.au
@@ -221,7 +221,6 @@ delfi.lv
 descriptivemail.com
 devils.com
 dialrequest.com
-diaz-diaz.serviceukraine.site
 differentmail.com
 dion.ne.jp
 dir.bg
@@ -322,7 +321,6 @@ freemail.aussiemail.com.au
 froggy.com.au
 fullsail.edu
 gala.net
-gallegos-ramirez.eloquentechoesstudio.homes
 galmail.co.za
 gate.net
 geling@hawaii.edu
@@ -347,7 +345,6 @@ go.cougars.com
 go.icq.com
 go.mustangs.com
 goddess.com
-gokusenpai.co.in
 grenoble-em.com
 grinnell.edu
 gsfwg.com
@@ -363,7 +360,6 @@ haywood.edu
 hbgsd.k12.pa.us
 hct.ac.ae
 hec.ca
-herrera-reese.textpulse.space
 hi-ho.ne.jp
 hillsdale.edu
 hillsgrammar.nsw.edu.au
@@ -427,6 +423,7 @@ indiana.edu
 indigo.ie
 inet.com.ua
 infinito.it
+infinitywebsol.com
 infoseek.co.jp
 infoweb.ne.jp
 insead.edu
@@ -472,7 +469,6 @@ kidsemail.org
 kings.edu.au
 kingscollege.qld.edu.au
 kinkyemail.com
-kirby-shields.whisperingwillowwonders.online
 klik.it
 kmtn.ru
 kornet.net
@@ -505,7 +501,6 @@ logantele.com
 login.live.com
 login.yahoo.com
 london.ir
-lopez-flynn.bemybestie.space
 louisville.edu
 love2exercise.com
 love2workout.com
@@ -515,6 +510,7 @@ lovemail.co.uk
 lovetoexercise.com
 lpemail.com
 lsu.edu
+lsyx.cc
 ltusd.org
 lyse.net
 mackillop.vic.edu.au
@@ -619,7 +615,6 @@ mineo.jp
 missouri.edu
 mit.edu
 mitsumoto.com
-moakt.space
 mobileemail.vodafonesa.co.za
 monash.edu
 montclair.edu
@@ -671,6 +666,7 @@ netmymail.com
 netnitco.net
 nexicom.net
 ngamail.net
+nicepl.com
 nifty.com
 nifty.ne.jp
 njit.edu
@@ -726,6 +722,7 @@ pilu.com
 pipeline.sbcc.edu
 pipni.cz
 pitbullmail.com
+pixy.casa
 plala.or.jp
 planet-school.de
 plus.net
@@ -774,13 +771,11 @@ redskinsspecialteams.com
 redskinsultimatefan.com
 regis.edu
 rette.net
-richards.eloquentechoesstudio.homes
 riseup.net
 rjhhgl.com
 rmcad.edu
 rmit.edu.au
 rocketmail.som
-rodriguez-mooney.craftycastlecreations.cyou
 russiamail.com
 rxpost.net
 ryerson.ca
@@ -829,7 +824,6 @@ skyafrica.co.za
 sloane.com
 smartemail.co.uk
 smc.edu
-smith.bemybestie.space
 smoove.org
 smu.edu
 smude.edu.in
@@ -840,7 +834,6 @@ spamcop.net
 speakeasy.net
 spectrum.net
 speedymail.net
-spencer-hernandez.eloquentechoesstudio.homes
 spexe.org
 spray.net
 sprintpcs.com
@@ -912,7 +905,6 @@ sverige.nu
 swtafe.vic.edu.au
 sydstu.catholic.edu.au
 syr.edu
-szcuenta.com
 t-2.net
 t-com.ne.jp
 tabasheer.com
@@ -925,8 +917,6 @@ tcu.edu
 teenmail.co.za
 tele2.no
 temple.edu
-tempmail.edu.kg
-tempverify.com
 tenison.catholic.edu.au
 thegamefanatic.com
 theriver.com
@@ -952,6 +942,7 @@ totallyintotravel.com
 totalmoviefan.com
 travel2newplaces.com
 triton.net
+trivalabs.dev
 troycable.net
 truman.edu
 truvista.net
@@ -971,7 +962,6 @@ uah.edu
 uakron.edu
 ualberta.ca
 ualr.edu
-uaxaim.com
 ubalt.edu
 ublaze.com
 ucalgary.ca
