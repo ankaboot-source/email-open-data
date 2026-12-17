@@ -105,6 +105,7 @@ binghamton.edu
 bip.net
 bitwiser.com
 biz.ezweb.ne.jp
+bk65q.anonbox.net
 bla.com
 black-sea.ro
 blackandchristian.com
@@ -262,6 +263,7 @@ ecmelb.catholic.edu.au
 ecomail.org
 edumail.co.za
 edumax.edu.vn
+effort.lat
 ego.co.th
 eim.ae
 ekolay.net
