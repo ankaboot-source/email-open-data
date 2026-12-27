@@ -3,7 +3,8 @@
 123-email.com
 1963chevrolet.com
 1963pontiac.com
-24mail.json.cm
+2021gmail.com
+45cacna.shop
 4degreez.com
 60gp.ovh.net
 8-0.net
@@ -14,7 +15,6 @@
 VFEmail
 aanet.com.au
 aapt.com.au
-abohere.com
 acatperson.com
 accesstoledo.com
 achs.edu
@@ -117,7 +117,6 @@ bnin.net
 bollywood2000.com
 boun.edu.tr
 box.punkt.pl
-boxlive247.com
 brainsurfer.de
 brandeis.edu
 breede.co.za
@@ -132,7 +131,6 @@ bryantstratton.edu
 bse.vic.edu.au
 bsu.edu
 bu.edu
-budhstayed.com
 buffalo.edu
 bulldogs.mgccc.edu
 bulloch.net
@@ -250,6 +248,7 @@ earthlink.com
 eastex.net
 easydoesit.com
 easyinfomail.co.za
+ebelay.com
 eclub.lv
 ecmelb.catholic.edu.au
 ecomail.org
@@ -309,6 +308,7 @@ ferris.edu
 fidnet.com
 fioptics.com
 fivestar.edu.au
+flafy.aclclouds.online
 flash.net
 flash.ro
 flashmail.club-internet.fr
@@ -322,7 +322,6 @@ freechal.com
 freemail.aussiemail.com.au
 froggy.com.au
 fullsail.edu
-fyvqy.anonbox.net
 gala.net
 galmail.co.za
 gate.net
@@ -348,7 +347,6 @@ go.cougars.com
 go.icq.com
 go.mustangs.com
 goddess.com
-goingmails.com
 grenoble-em.com
 grinnell.edu
 gsfwg.com
@@ -359,6 +357,7 @@ hallmarkcollege.edu
 hananet.net
 harding.edu
 hargray.com
+havennyc.site
 hawaii.edu
 haywood.edu
 hbgsd.k12.pa.us
@@ -480,6 +479,7 @@ ksu.edu
 kth.se
 ku.edu
 ku.edu.tr
+kubi91.eu.cc
 kuronowish.com
 kuwait.ir
 lagoon.nc
@@ -490,7 +490,6 @@ lau.edu
 lavacheautomatique.com
 law.ac.uk
 le.ac.uk
-liangzai.eu.cc
 liberty.edu
 like.com
 live.com.com
@@ -612,6 +611,7 @@ metrocast.net
 metrostate.edu
 miamioh.edu
 micro2media.com
+microslop.asia
 mills.edu
 mimer.no
 mineo.jp
@@ -676,6 +676,7 @@ nmsu.edu
 nom-prenom.com
 nonomail.com
 nowmail.co.nz
+nowmail.in
 nownuri.net
 ns.sympatico.ca
 ntebb.no
@@ -717,6 +718,7 @@ pattayacitythailand.com
 pcc.edu
 pcisys.net
 pdx.edu
+penkalo.cc
 pennsylvania.usa.com
 personainternet.com
 pikara.ne.jp
@@ -756,7 +758,6 @@ psu.edu
 pymblelc.nsw.edu.au
 qatar.cmu.edu
 qsl.net
-quarrymail.tech
 qub.ac.uk
 queensu.ca
 quick.cz
@@ -781,6 +782,7 @@ rocketmail.som
 russiamail.com
 rxpost.net
 ryerson.ca
+ryzt.aecvkgqz.biz.id
 safat.info
 safe-mailbox.com
 saic.edu
@@ -819,7 +821,6 @@ simplelogin.com
 sina.com.hk
 sister.com
 siu.edu
-sivabanu.33mail.com
 sizzling.com
 skidmore.edu
 skins4life.com
@@ -919,8 +920,9 @@ tc3net.com
 tcu.edu
 teenmail.co.za
 tele2.no
-temp-mail-go.info
+temp-mail-365.info
 temple.edu
+tempm.email
 tenison.catholic.edu.au
 thegamefanatic.com
 theriver.com
@@ -1194,9 +1196,9 @@ wustl.edu
 wuvoo.com
 wvup.edu
 wyoming.com
+xhcpp.anonbox.net
 xmail.net
 xnet.co.nz
-xtr.gotri.biz.id
 xtramail.xtra.co.nz
 y1hoo.com
 ya.com
@@ -1211,6 +1213,7 @@ yahoo.conm
 yahoo.vom
 yckps.edu.sg
 ycp.edu
+ydwhcm.com
 yhaoo.com
 ymail.ne.jp
 ymobile1.ne.jp
