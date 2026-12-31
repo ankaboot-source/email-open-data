@@ -24,7 +24,6 @@ aggiemail.usu.edu
 ahoo.com
 ahsa.ws
 aic.wa.edu.au
-aiforlife.tech
 aklan.com
 alaska.edu
 alavatotal.com
@@ -53,7 +52,6 @@ aol.in
 aolchat.fr
 aolmail.aol.com.br
 aool.com
-apimza.id
 appstate.edu
 aprava.com
 arab.ir
@@ -73,6 +71,7 @@ aucegypt.edu
 aug.com
 aum.edu
 auone-net.jp
+autohaze.lol
 avasmail.com.mv
 avc.edu
 axarnet.com
@@ -114,12 +113,12 @@ bluezone.no
 bmi.net
 bne.catholic.edu.au
 bnin.net
+boli.my.id
 bollywood2000.com
 boun.edu.tr
 box.punkt.pl
 brainsurfer.de
 brandeis.edu
-brdtu.anonbox.net
 breede.co.za
 bresnan.com
 brighthouse.com
@@ -143,16 +142,17 @@ cablevision.net.mx
 cac.qld.edu.au
 cadinfo.net
 cairn.edu
+caleioz.com
 calpoly.edu
 canal21.com
 cantab.net
-capcutz.id
 caress.com
 carleton.ca
 carroll.edu
 cartooners.com
 case.edu
 catalunyamail.com
+cazete.my.id
 cbcfremantle.wa.edu.au
 cbn.net.id
 cc.utulsa.edu
@@ -253,6 +253,7 @@ easyinfomail.co.za
 eclub.lv
 ecmelb.catholic.edu.au
 ecomail.org
+edu-mail.edu.rs
 edumail.co.za
 edumax.edu.vn
 ego.co.th
@@ -322,11 +323,9 @@ freechal.com
 freemail.aussiemail.com.au
 froggy.com.au
 fullsail.edu
-furying.com
 gala.net
 galmail.co.za
 gate.net
-gbpxw.net
 geling@hawaii.edu
 georgetown.edu
 georgiasouthern.edu
@@ -371,6 +370,7 @@ hitel.net
 hitthepuck.com
 hkis.edu.hk
 hmc.edu
+hoitalsp.com
 homtail.co.uk
 hong-kong-1.com
 hope.ac.uk
@@ -382,6 +382,7 @@ hotmail.sk
 hptmail.co.uk
 hptmail.com
 htcnet.net
+huhelo.my.id
 human.lv
 huskies.com
 husky.neu.edu
@@ -490,7 +491,7 @@ lau.edu
 lavacheautomatique.com
 law.ac.uk
 le.ac.uk
-leohome.site
+lhz.loc.cc
 liberty.edu
 like.com
 live.com.com
@@ -634,6 +635,7 @@ mts.net
 mtu.edu
 mustangs.com
 mvtvwireless.com
+mxboxs.top
 my.bcit.ca
 my.csun.edu
 my.screenname.aol.com
@@ -669,7 +671,6 @@ netmymail.com
 netnitco.net
 nexicom.net
 ngamail.net
-ngkieuhoabh.pro.vn
 nifty.com
 nifty.ne.jp
 njit.edu
@@ -700,6 +701,7 @@ olemiss.edu
 onatoo.com
 online.no
 onmail.com
+onmp6.anonbox.net
 oopsmail.com
 open.by
 openmail.cc
@@ -709,6 +711,7 @@ orange.com
 orcon.net.nz
 osu.edu
 oumail.ou.edu
+packvi.net
 pakistani.ws
 paran.com
 parsimail.com
@@ -756,6 +759,7 @@ pstcc.edu
 psu.edu
 pymblelc.nsw.edu.au
 qatar.cmu.edu
+qmq.me
 qsl.net
 qub.ac.uk
 queensu.ca
@@ -781,6 +785,7 @@ rocketmail.som
 russiamail.com
 rxpost.net
 ryerson.ca
+s3corp.com.vn
 safat.info
 safe-mailbox.com
 saic.edu
@@ -829,7 +834,6 @@ smc.edu
 smoove.org
 smu.edu
 smude.edu.in
-snowrot.com
 so-net.ne.jp
 solalto.edu.gt
 sou.edu
@@ -919,9 +923,9 @@ tc3net.com
 tcu.edu
 teenmail.co.za
 tele2.no
+temp-box.com
 temple.edu
 tenison.catholic.edu.au
-thailinhk.io.vn
 thegamefanatic.com
 theriver.com
 thinkpost.net
@@ -998,7 +1002,6 @@ unimelb.edu.au
 unique.edu.pk
 unisa.edu.au
 unitedemailsystems.com
-unitedwe.gay
 unitir.edu.al
 unl.edu
 uno.edu
